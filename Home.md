@@ -10,6 +10,5 @@
 
 ## Modelo conceptual ER
 
-[Link](http://i65.tinypic.com/2q89e7r.jpg)
 
 [Link](https://docs.google.com/document/d/1770EPP1Q7hm8mzrEOYoCsqkYK_yaOny0F1OwSdoUAAw/edit?usp=sharing)

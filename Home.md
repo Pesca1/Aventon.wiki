@@ -10,4 +10,4 @@
 
 ## Modelo conceptual
 
-[IMG] http://i65.tinypic.com/2q89e7r.jpg [/IMG]
+[Link] (http://i65.tinypic.com/2q89e7r.jpg)

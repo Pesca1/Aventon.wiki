@@ -8,6 +8,6 @@
 
 # Entrega 2
 
-## Modelo conceptual
+## Modelo conceptual ER
 
-[Link] (http://i65.tinypic.com/2q89e7r.jpg)
+[Link](http://i65.tinypic.com/2q89e7r.jpg)

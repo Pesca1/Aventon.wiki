@@ -26,6 +26,6 @@
 
 [Link](https://onedrive.live.com/view.aspx?cid=b80af8c855cb6370&page=view&resid=B80AF8C855CB6370!6399&parId=B80AF8C855CB6370!6379&authkey=!AG7TliOg0sYB5LE&app=Word)
 
-#Scrum Diario 1, 13/05/2018
+# Scrum Diario 1, 13/05/2018
 
 [Link](https://docs.google.com/document/d/1bH0lpS-Lmv16QNNXvMfs7SI9JjPzceDTp73O-nRiu4g/edit?usp=sharing)

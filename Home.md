@@ -29,3 +29,7 @@
 # Scrum Diario 1, 13/05/2018
 
 [Link](https://docs.google.com/document/d/1bH0lpS-Lmv16QNNXvMfs7SI9JjPzceDTp73O-nRiu4g/edit?usp=sharing)
+
+# Scrum Diario 3, 27/05/2018
+
+[Link](https://docs.google.com/document/d/1rOZcFW5Mjd1UeqVlYnKFn3y4P2CWB1GXExUc1PoHv6Q/edit)
